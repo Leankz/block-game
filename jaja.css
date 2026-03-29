@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #000;
+  color: #fff;
+}
+
+h1 {
+  margin: 10px 0;
+  font-size: 1.5rem;
+}
+  .firma {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: red;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.firma:hover {
+  color: yellow;
+  text-shadow: 0 0 10px white;
+  transform: scale(1.05);
+}
+
+
+/* CONTENEDOR */
+#game {
+  position: relative;
+  width: 95%;
+  height: 60vh;
+  margin: auto;
+  border: 2px solid white;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* CUADRADO */
+#target {
+  width: 60px; /* más grande para dedo */
+  height: 60px;
+  background: white;
+  position: absolute;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  touch-action: manipulation; /* mejora toque */
+}
+
+/* EFECTO */
+#target:active {
+  transform: scale(1.3);
+  box-shadow: 0 0 20px white;
+}
+
+/* RESPONSIVE EXTRA */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  #game {
+    height: 55vh;
+  }
+
+  #target {
+    width: 70px;
+    height: 70px;
+    
+  }
+  .firma {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #888;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.firma:hover {
+  color: white;
+  text-shadow: 0 0 10px white;
+  transform: scale(1.05);
+}
+}
